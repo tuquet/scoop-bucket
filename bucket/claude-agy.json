@@ -1,13 +1,13 @@
 {
-    "version": "8.1.29",
+    "version": "8.1.31",
     "description": "Claude Code CLI with Google Antigravity OAuth integration (Zero API cost & On-Demand Proxy Lifecycle)",
     "homepage": "https://github.com/tuquet/claude-agy",
     "license": "MIT",
     "depends": "nodejs-lts",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.29/CLIProxyAPI_8.1.29_windows_amd64.zip",
-            "hash": "31496f6cf6abf9ae1ec44d2dab5ea9e8af17153a807353c9676e49bd809c938e"
+            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.31/CLIProxyAPI_8.1.31_windows_amd64.zip",
+            "hash": "08425d64d599b34d6e2ad15dff17372aa5e95189bd20758205dc6fea7e317650"
         }
     },
     "bin": "bin\\claude-agy",
